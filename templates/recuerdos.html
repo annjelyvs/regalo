@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Recuerdos</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='css/recuerdos.css') }}">
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="background"></div>
+
+<header>
+
+<h1>Nuestros recuerdos</h1>
+
+<p>
+
+Momentos que quedarán para siempre.
+
+</p>
+
+</header>
+
+<section class="gallery">
+
+    <div class="polaroid" onclick="event.stopPropagation(); abrir(this)">
+        <img src="{{ url_for('static', filename='img/foto1.jpeg') }}">
+        <p>3/07/2026</p>
+    </div>
+
+    <div class="polaroid" onclick="event.stopPropagation(); abrir(this)">
+        <img src="{{ url_for('static', filename='img/foto2.jpeg') }}">
+        <p>3/07/2026</p>
+    </div>
+
+    <div class="polaroid" onclick="event.stopPropagation(); abrir(this)">
+        <img src="{{ url_for('static', filename='img/foto3.jpeg') }}">
+        <p>3/07/2026</p>
+    </div>
+
+    <div class="polaroid" onclick="event.stopPropagation();abrir(this)">
+        <img src="{{ url_for('static', filename='img/foto4.jpeg') }}">
+        <p>3/07/2026</p>
+    </div>
+
+    <div class="polaroid" onclick="event.stopPropagation(); abrir(this)">
+        <img src="{{ url_for('static', filename='img/foto5.jpeg') }}">
+        <p>3/07/2026</p>
+    </div>
+
+    
+    <div class="polaroid" onclick="event.stopPropagation(); abrir(this)">
+        <img src="{{ url_for('static', filename='img/foto6.jpeg') }}">
+        <p>Mairon el mejor</p>
+    </div>
+    
+    <div class="polaroid" onclick="event.stopPropagation(); abrir(this)">
+        <img src="{{ url_for('static', filename='img/foto7.jpeg') }}">
+        <p>2025</p>
+    </div>
+
+    
+    <div class="polaroid" onclick="event.stopPropagation(); abrir(this)">
+        <img src="{{ url_for('static', filename='img/foto8.jpeg') }}">
+        <p>2025</p>
+    </div>
+
+</section>
+
+<div class="volver">
+
+<a href="/menu">
+
+Volver al menú
+
+</a>
+
+</div>
+
+<script src="{{ url_for('static', filename='js/recuerdos.js') }}"></script>
+
+</body>
+
+</html>

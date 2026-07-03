@@ -1,0 +1,356 @@
+:root{
+
+    --violet:#9381FF;
+    --blue:#B8B8FF;
+    --yellow:#FFE66D;
+    --pink:#FFD6FF;
+    --cerise:#FF4D8D;
+
+    --white:#ffffff;
+    --text:#4B4453;
+
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    min-height:100vh;
+
+    overflow-x:hidden;
+
+    background:linear-gradient(135deg,
+    var(--violet),
+    var(--blue),
+    var(--pink));
+
+}
+
+/*==============================*/
+
+.background{
+
+    position:fixed;
+
+    inset:0;
+
+    z-index:-3;
+
+    background:
+
+    radial-gradient(circle at 20% 20%,rgba(255,255,255,.35),transparent 25%),
+
+    radial-gradient(circle at 80% 70%,rgba(255,255,255,.25),transparent 30%),
+
+    radial-gradient(circle at 60% 40%,rgba(255,255,255,.15),transparent 20%);
+
+}
+
+/*==============================*/
+
+.particles{
+
+    position:fixed;
+
+    inset:0;
+
+    overflow:hidden;
+
+    z-index:-2;
+
+}
+
+.particles::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:200%;
+    height:200%;
+
+    background-image:
+
+    radial-gradient(white 2px,transparent 2px);
+
+    background-size:70px 70px;
+
+    animation:particles 55s linear infinite;
+
+    opacity:.25;
+
+}
+
+/*==============================*/
+
+header{
+
+    padding-top:80px;
+
+    text-align:center;
+
+    color:white;
+
+}
+
+header h3{
+
+    font-size:22px;
+
+    font-weight:500;
+
+    letter-spacing:2px;
+
+    opacity:.9;
+
+}
+
+header h1{
+
+    margin-top:20px;
+
+    font-size:65px;
+
+    font-family:'Playfair Display',serif;
+
+    text-shadow:0 10px 20px rgba(0,0,0,.15);
+
+}
+
+header p{
+
+    width:750px;
+
+    max-width:90%;
+
+    margin:25px auto;
+
+    font-size:22px;
+
+    line-height:38px;
+
+}
+
+/*==============================*/
+
+.cards{
+
+    width:1200px;
+
+    max-width:95%;
+
+    margin:70px auto;
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:35px;
+
+}
+
+/*==============================*/
+
+.card{
+
+    position:relative;
+
+    text-decoration:none;
+
+    color:white;
+
+    padding:45px 30px;
+
+    border-radius:30px;
+
+    overflow:hidden;
+
+    background:rgba(255,255,255,.12);
+
+    backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.25);
+
+    transition:.45s;
+
+    box-shadow:0 15px 40px rgba(0,0,0,.12);
+
+}
+
+.card::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    background:linear-gradient(135deg,
+    rgba(255,255,255,.15),
+    transparent);
+
+    opacity:0;
+
+    transition:.5s;
+
+}
+
+.icon{
+
+    font-size:75px;
+
+    margin-bottom:30px;
+
+    transition:.4s;
+
+}
+
+.card h2{
+
+    font-size:34px;
+
+    margin-bottom:18px;
+
+    font-family:'Playfair Display',serif;
+
+}
+
+.card p{
+
+    font-size:18px;
+
+    line-height:32px;
+
+    opacity:.95;
+
+}
+
+/*==============================*/
+
+.card:hover{
+
+    transform:translateY(-15px) scale(1.04);
+
+    box-shadow:0 25px 60px rgba(0,0,0,.22);
+
+    border:1px solid rgba(255,255,255,.55);
+
+}
+
+.card:hover::before{
+
+    opacity:1;
+
+}
+
+.card:hover .icon{
+
+    transform:scale(1.2) rotate(-8deg);
+
+}
+
+/*==============================*/
+
+@keyframes particles{
+
+    from{
+
+        transform:translateY(0);
+
+    }
+
+    to{
+
+        transform:translateY(-220px);
+
+    }
+
+}
+
+/*==============================*/
+
+@media(max-width:1000px){
+
+.cards{
+
+    grid-template-columns:1fr;
+
+}
+
+header h1{
+
+    font-size:48px;
+
+}
+
+header p{
+
+    font-size:19px;
+
+    line-height:32px;
+
+}
+
+.card{
+
+    max-width:650px;
+
+    margin:auto;
+
+}
+
+}
+
+@media(max-width:600px){
+
+header{
+
+    padding-top:50px;
+
+}
+
+header h1{
+
+    font-size:38px;
+
+}
+
+header h3{
+
+    font-size:18px;
+
+}
+
+header p{
+
+    font-size:17px;
+
+}
+
+.icon{
+
+    font-size:55px;
+
+}
+
+.card h2{
+
+    font-size:28px;
+
+}
+
+.card p{
+
+    font-size:16px;
+
+    line-height:28px;
+
+}
+
+}

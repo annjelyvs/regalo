@@ -1,0 +1,360 @@
+:root{
+
+    --violet:#9381FF;
+    --blue:#B8B8FF;
+    --pink:#FFD6FF;
+    --cerise:#FF4D8D;
+
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+    min-height:100vh;
+
+    background:linear-gradient(
+    135deg,
+    var(--violet),
+    var(--blue),
+    var(--pink));
+
+}
+
+/*============================*/
+
+header{
+
+    text-align:center;
+    padding:60px 20px;
+    color:white;
+
+}
+
+header h1{
+
+    font-size:55px;
+    font-family:'Playfair Display',serif;
+
+}
+
+header p{
+
+    margin-top:20px;
+    font-size:22px;
+
+}
+
+/*============================*/
+
+.gallery{
+
+    width:min(1200px,95%);
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+    gap:50px;
+
+    padding-bottom:100px;
+
+}
+
+/*============================*/
+
+.polaroid{
+
+    display:flex;
+    flex-direction:column;
+
+    background:white;
+
+    padding:15px 15px 25px;
+
+    border-radius:5px;
+
+    box-shadow:0 15px 30px rgba(0,0,0,.2);
+
+    cursor:pointer;
+
+    transition:.4s;
+
+    animation:float 4s ease-in-out infinite;
+
+}
+
+.polaroid:nth-child(odd){
+
+    rotate:-4deg;
+
+}
+
+.polaroid:nth-child(even){
+
+    rotate:4deg;
+
+}
+
+.polaroid:hover{
+
+    transform:scale(1.05);
+
+}
+
+/*============================*/
+/* IMÁGENES */
+/*============================*/
+
+.polaroid img{
+
+    width:100%;
+
+    height:auto;
+
+    max-height:320px;
+
+    object-fit:contain;
+
+    display:block;
+
+    background:#f5f5f5;
+
+    border-radius:3px;
+
+}
+
+/*============================*/
+
+.polaroid p{
+
+    text-align:center;
+    margin-top:15px;
+    font-size:18px;
+    color:#444;
+
+}
+
+/*============================*/
+
+@keyframes float{
+
+    0%,100%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-10px);
+
+    }
+
+}
+
+/*============================*/
+
+.polaroid.active{
+
+    position:fixed;
+
+    top:50%;
+    left:50%;
+
+    width:min(500px,90vw);
+
+    z-index:999;
+
+    transform:translate(-50%,-50%) rotate(0deg) scale(1.15);
+
+    animation:none;
+
+    box-shadow:0 30px 60px rgba(0,0,0,.35);
+
+}
+
+/*============================*/
+
+.volver{
+
+    display:flex;
+    justify-content:center;
+    padding:40px;
+
+}
+
+.volver a{
+
+    text-decoration:none;
+
+    background:white;
+
+    color:var(--cerise);
+
+    padding:15px 30px;
+
+    border-radius:40px;
+
+    font-weight:600;
+
+}
+
+/*============================
+        RESPONSIVE
+============================*/
+
+/* TABLET */
+
+@media(max-width:768px){
+
+    header{
+
+        padding:40px 20px;
+
+    }
+
+    header h1{
+
+        font-size:38px;
+        line-height:45px;
+
+    }
+
+    header p{
+
+        font-size:18px;
+        line-height:28px;
+
+    }
+
+    .gallery{
+
+        grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+        gap:35px;
+        width:92%;
+
+    }
+
+    .polaroid{
+
+        padding:12px 12px 20px;
+
+    }
+
+    .polaroid img{
+
+        max-height:260px;
+
+    }
+
+    .polaroid p{
+
+        font-size:16px;
+
+    }
+
+    .polaroid.active{
+
+        width:min(420px,92vw);
+
+        transform:translate(-50%,-50%) scale(1.08);
+
+    }
+
+    .volver{
+
+        padding:30px;
+
+    }
+
+    .volver a{
+
+        padding:14px 24px;
+        font-size:16px;
+
+    }
+
+}
+
+/* CELULAR */
+
+@media(max-width:480px){
+
+    header{
+
+        padding:30px 15px;
+
+    }
+
+    header h1{
+
+        font-size:28px;
+        line-height:35px;
+
+    }
+
+    header p{
+
+        font-size:15px;
+        line-height:24px;
+
+    }
+
+    .gallery{
+
+        grid-template-columns:1fr;
+        gap:25px;
+        width:90%;
+
+    }
+
+    .polaroid{
+
+        width:100%;
+        padding:10px 10px 20px;
+
+    }
+
+    .polaroid img{
+
+        max-height:220px;
+
+    }
+
+    .polaroid p{
+
+        font-size:14px;
+
+    }
+
+    .polaroid.active{
+
+        width:92vw;
+
+        transform:translate(-50%,-50%) scale(1);
+
+    }
+
+    .volver{
+
+        padding:20px;
+
+    }
+
+    .volver a{
+
+        width:100%;
+        text-align:center;
+        padding:14px;
+        font-size:15px;
+
+    }
+
+}

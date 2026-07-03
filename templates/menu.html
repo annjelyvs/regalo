@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Menú Principal</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/menu.css') }}">
+
+</head>
+
+<body>
+
+    <div class="background"></div>
+
+    <div class="particles"></div>
+
+    <header>
+
+        <h3>Annia IceCream</h3>
+
+        <h1>
+
+            Una pequeña sorpresa...
+
+        </h1>
+
+        <p>
+
+            Gracias por todo lo que nos enseñó.
+            Esperamos que disfrute este pequeño recorrido.
+
+        </p>
+
+    </header>
+
+    <section class="cards">
+
+    <a href="/cartas" class="card">
+
+    <div class="icon">
+
+    💌
+
+    </div>
+
+    <h2>Cartas</h2>
+
+    <p>
+
+    Descubre los mensajes
+    que cada uno preparó
+    con mucho cariño.
+
+    </p>
+
+    </a>
+
+
+    <a href="/recuerdos" class="card">
+
+    <div class="icon">
+
+    📸
+
+    </div>
+
+    <h2>Recuerdos</h2>
+
+    <p>
+
+    Fotografías,
+    momentos y anécdotas
+    que siempre recordaremos.
+
+    </p>
+
+    </a>
+
+    </section>
+
+    <script src="{{ url_for('static', filename='js/menu.js') }}"></script>
+
+    </body>
+</html>

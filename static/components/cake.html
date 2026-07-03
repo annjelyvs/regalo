@@ -1,0 +1,73 @@
+<div class="cake-wrapper">
+
+    <div class="birthday-title">
+        <h1>¡Feliz Cumpleaños!</h1>
+        <p>Gracias por inspirarnos cada día.</p>
+    </div>
+
+    <div class="cake">
+
+        <!-- VELA -->
+        <div class="candle">
+            <div class="flame"></div>
+        </div>
+
+        <!-- DECORACIONES SUPERIORES -->
+        <div class="sprinkles">
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+        <!-- PISO 1 -->
+        <div class="layer layer-top">
+            <div class="icing"></div>
+        </div>
+
+        <!-- PISO 2 -->
+        <div class="layer layer-middle">
+            <div class="icing"></div>
+        </div>
+
+        <!-- PISO 3 -->
+        <div class="layer layer-bottom">
+            <div class="icing"></div>
+        </div>
+
+        <!-- BASE -->
+        <div class="plate"></div>
+
+    </div>
+
+    <div class="message-card">
+
+        <h2>🎉 ¡Feliz cumpleaños, profesor!</h2>
+
+        <p>
+            Gracias por cada enseñanza,
+            por su paciencia y por motivarnos
+            a seguir aprendiendo.
+
+            Esperamos que esta pequeña sorpresa
+            le recuerde cuánto apreciamos todo
+            lo que hizo por nosotros.
+
+            ❤️
+        </p>
+
+        <button id="continueBtn" onclick="window.location.href='/menu'">
+            Comenzar la sorpresa
+        </button>
+
+    </div>
+
+</div>
+
+<audio id="cakeAudio" preload="auto">
+    <source src="{{ url_for('static', filename='audio/cumpleaños.mp3') }}" type="audio/mpeg">
+</audio>

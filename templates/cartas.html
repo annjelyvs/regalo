@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Cartas para nuestro Instructor</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/cartas.css') }}">
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="background"></div>
+<div class="lights"></div>
+
+<header>
+
+    <h1>Cartas para nuestro Instructor</h1>
+
+    <p>
+        Cada sobre guarda un pedacito de nuestro agradecimiento.
+        Gracias por acompañarnos durante esta etapa.
+    </p>
+
+</header>
+
+<section class="envelopes">
+
+    <!-- ANA -->
+    <div class="envelope" onclick="abrirCarta('ana', this)">
+
+        <div class="lid"></div>
+
+        <div class="front">
+
+            <div class="seal">❤</div>
+
+        </div>
+
+        <span class="nombre">Ana</span>
+
+    </div>
+
+    <!-- DAYANA -->
+    <div class="envelope" onclick="abrirCarta('dayana', this)">
+
+        <div class="lid"></div>
+
+        <div class="front">
+
+            <div class="seal">❤</div>
+
+        </div>
+
+        <span class="nombre">Dayana</span>
+
+    </div>
+
+    <!-- ISA -->
+    <div class="envelope" onclick="abrirCarta('isa', this)">
+
+        <div class="lid"></div>
+
+        <div class="front">
+
+            <div class="seal">❤</div>
+
+        </div>
+
+        <span class="nombre">Isa</span>
+
+    </div>
+
+    <!-- ANNJELY -->
+    <div class="envelope" onclick="abrirCarta('annjely', this)">
+
+        <div class="lid"></div>
+
+        <div class="front">
+
+            <div class="seal">❤</div>
+
+        </div>
+
+        <span class="nombre">Annjely</span>
+
+    </div>
+
+    <!-- NICOLK -->
+    <div class="envelope" onclick="abrirCarta('nicolk', this)">
+
+        <div class="lid"></div>
+
+        <div class="front">
+
+            <div class="seal">❤</div>
+
+        </div>
+
+        <span class="nombre">Nicolk</span>
+
+    </div>
+
+</section>
+
+<!-- VISOR DE LA CARTA -->
+
+<div id="visorCarta">
+
+    <div class="paper">
+
+        <button id="cerrarCarta">
+
+            ✕
+
+        </button>
+
+        <h2 id="tituloCarta"></h2>
+
+        <p id="contenidoCarta"></p>
+
+    </div>
+
+</div>
+
+<div class="volver">
+
+    <a href="/menu">
+
+        Volver al menú
+
+    </a>
+
+</div>
+
+<script src="{{ url_for('static', filename='js/cartas.js') }}"></script>
+
+</body>
+
+</html>
