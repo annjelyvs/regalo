@@ -42,9 +42,9 @@ def recuerdos():
 # MENSAJE FINAL
 # ==========================
 
-@app.route("/final")
-def final():
-    return render_template("final.html")
+@app.route("/galaxia")
+def galaxia():
+    return render_template("galaxia.html")
 
 
 if __name__ == "__main__":
